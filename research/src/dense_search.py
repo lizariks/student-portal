@@ -21,16 +21,18 @@ from sentence_transformers import SentenceTransformer
 
 MODELS = {
     "e5": {
-        "name":        "intfloat/multilingual-e5-base",
-        "query_prefix":    "query: ",
-        "passage_prefix":  "passage: ",
-        "max_tokens":  512,
+        "name":           "intfloat/multilingual-e5-base",
+        "query_prefix":   "query: ",
+        "passage_prefix": "passage: ",
+        "max_words":      380,
+        "batch_size":     32,
     },
     "bge_m3": {
-        "name":        "BAAI/bge-m3",
-        "query_prefix":    "",
-        "passage_prefix":  "",
-        "max_tokens":  8192,
+        "name":           "BAAI/bge-m3",
+        "query_prefix":   "",
+        "passage_prefix": "",
+        "max_words":      500,  # conservative RAM limit for CPU
+        "batch_size":     8,
     },
 }
 
@@ -56,7 +58,7 @@ class DenseIndex:
             texts,
             normalize_embeddings=True,
             show_progress_bar=True,
-            batch_size=32,
+            batch_size=cfg["batch_size"],
         )
         print(f"  Encoded in {time.time()-t0:.1f}s")
 
@@ -133,13 +135,12 @@ if __name__ == "__main__":
             with open(chunk_path, encoding="utf-8") as f:
                 chunks = json.load(f)
 
-            # Filter out oversized chunks for e5 (max ~380 words)
-            chunks_e5 = [c for c in chunks if c["word_count"] <= 380]
-
-            print(f"\n  Chunking: {chunk_type}  ({len(chunks)} chunks, {len(chunks_e5)} within e5 limit)")
+            print(f"\n  Chunking: {chunk_type}  ({len(chunks)} chunks)")
 
             for model_key in ["e5", "bge_m3"]:
-                safe_chunks = chunks_e5 if model_key == "e5" else chunks
+                max_w = MODELS[model_key]["max_words"]
+                safe_chunks = [c for c in chunks if c["word_count"] <= max_w]
+                print(f"    {model_key}: {len(safe_chunks)} chunks within word limit ({max_w})")
                 try:
                     index = DenseIndex(safe_chunks, model_key)
                     metrics = evaluate(index, dev_q, course)
