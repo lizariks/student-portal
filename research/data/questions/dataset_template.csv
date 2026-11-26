@@ -1,0 +1,62 @@
+question_id,question,question_type,course,lecture_id,lecture_index,target_slides,answer_fragment,split,source
+DL001,Що таке глибинне навчання і чим воно відрізняється від звичайного машинного навчання?,definitional,deep_learning,1.1. Введення в глибинне навчання (частина 1-2),1,[FILL],[FILL],dev,manual
+DL002,Які основні кроки потрібно виконати щоб навчити нейронну мережу?,procedural,deep_learning,1.1. Введення в глибинне навчання (частина 1-2),1,[FILL],[FILL],dev,manual
+DL003,Що таке overfitting і як його уникнути?,definitional,deep_learning,2.1. Основи навчання глибоких нейроних мереж,5,[FILL],[FILL],dev,manual
+DL004,Що таке перенавчання нейромережі?,term_gap,deep_learning,2.1. Основи навчання глибоких нейроних мереж,5,[FILL],[FILL],dev,manual
+DL005,Як зменшити похибку моделі під час тренування?,paraphrase,deep_learning,1.3 Функція втрат та оптимізація,3,[FILL],[FILL],dev,manual
+DL006,Що таке loss function?,term_gap,deep_learning,1.3 Функція втрат та оптимізація,3,[FILL],[FILL],dev,manual
+DL007,Як працює алгоритм зворотного поширення помилки?,definitional,deep_learning,1.4 Введення в нейронні мережі. Backpropagation,4,[FILL],[FILL],dev,manual
+DL008,Що таке backpropagation?,term_gap,deep_learning,1.4 Введення в нейронні мережі. Backpropagation,4,[FILL],[FILL],dev,manual
+DL009,Як класифікувати зображення за допомогою нейромережі?,procedural,deep_learning,1.2 Класифікація зображень,2,[FILL],[FILL],dev,manual
+DL010,Що таке transfer learning і коли його застосовують?,definitional,deep_learning,3.8. Перенесення навчання (Transfer Learning)(Python) (Нейромережі для комп зору),17,[FILL],[FILL],dev,manual
+DL011,Як перенести знання з однієї моделі на іншу задачу?,paraphrase,deep_learning,3.8. Перенесення навчання (Transfer Learning)(Python) (Нейромережі для комп зору),17,[FILL],[FILL],dev,manual
+DL012,Що таке CNN і для чого вона використовується?,definitional,deep_learning,3.2. Згорткові нейроні мережі. Детальний огляд архітектури (Нейромережі для комп зору),12,[FILL],[FILL],dev,manual
+DL013,Як влаштована архітектура згорткової нейромережі?,paraphrase,deep_learning,3.2. Згорткові нейроні мережі. Детальний огляд архітектури (Нейромережі для комп зору),12,[FILL],[FILL],dev,manual
+DL014,Що таке data augmentation?,definitional,deep_learning,3.10. Доповнення даних (data augmentation)(Python) (Нейромережі для комп зору),10,[FILL],[FILL],dev,manual
+DL015,Навіщо збільшувати навчальний датасет штучно?,paraphrase,deep_learning,3.10. Доповнення даних (data augmentation)(Python) (Нейромережі для комп зору),10,[FILL],[FILL],dev,manual
+DL016,Що таке fine-tuning нейромережі?,definitional,deep_learning,3.9. Тонке налаштування нейронної мережі (fine tining)(Python) (Нейромережі для комп зору),18,[FILL],[FILL],test,manual
+DL017,Як налаштувати попередньо навчену модель під нову задачу?,paraphrase,deep_learning,3.9. Тонке налаштування нейронної мережі (fine tining)(Python) (Нейромережі для комп зору),18,[FILL],[FILL],test,manual
+DL018,Що таке word embedding?,definitional,deep_learning,4.3. Word Embeddings – щільні векторні представлення слів,20,[FILL],[FILL],test,manual
+DL019,Як представити слово числовим вектором?,paraphrase,deep_learning,4.3. Word Embeddings – щільні векторні представлення слів,20,[FILL],[FILL],test,manual
+DL020,Як зберегти натреновану нейромережу в Python?,procedural,deep_learning,2.3_Збереження нейронної мережі та іі використання  (Python),7,[FILL],[FILL],test,manual
+DL021,Що таке Keras Tuner?,definitional,deep_learning,2.4 Keras Tuner - автоматична оптимізація гіперпараметрів нейромережі,8,[FILL],[FILL],test,manual
+DL022,Як автоматично підібрати гіперпараметри нейромережі?,paraphrase,deep_learning,2.4 Keras Tuner - автоматична оптимізація гіперпараметрів нейромережі,8,[FILL],[FILL],test,manual
+DL023,Що таке tokenization тексту?,definitional,deep_learning,4.1. Text Tokenization and Converting Sentences to Sequences,19,[FILL],[FILL],test,manual
+DL024,Як перетворити речення на числову послідовність?,paraphrase,deep_learning,4.1. Text Tokenization and Converting Sentences to Sequences,19,[FILL],[FILL],test,manual
+DL025,Що таке оверфіт і як зрозуміти що він стався?,term_gap,deep_learning,2.1. Основи навчання глибоких нейроних мереж,5,[FILL],[FILL],test,manual
+DL026,Як покращити точність розпізнавання зображень?,procedural,deep_learning,3.4. Візуалізація згорткової нейромережі покращення точності розпізнавання зображень (Python) (Нейромережі для комп зору),14,[FILL],[FILL],test,manual
+DL027,Що таке попередньо навчені моделі і де їх взяти?,definitional,deep_learning,3.5. Попередньо навчені нейромережі (Python) (Нейромережі для комп зору),15,[FILL],[FILL],test,manual
+DL028,Як підготувати власний набір зображень для навчання?,procedural,deep_learning,3.7. Підготовка власного набору зображень в Keras (Python) (Нейромережі для комп зору),16,[FILL],[FILL],test,manual
+DL029,Яка різниця між детектуванням і класифікацією об'єктів?,paraphrase,deep_learning,3.3. Розпізнавання об`єктів на зображеннях (Python) (Нейромережі для комп зору),13,[FILL],[FILL],test,manual
+DL030,Як виконати мультикласову класифікацію з аугментацією?,procedural,deep_learning,3.11. Мультикласова класифікація з доповнення даних (data augmentation)(Python) (Нейромережі для комп зору),11,[FILL],[FILL],test,manual
+DL031,Що таке градієнтний спуск?,definitional,deep_learning,1.3 Функція втрат та оптимізація,3,[FILL],[FILL],test,manual
+DL032,Як оптимізувати навчання нейромережі?,paraphrase,deep_learning,1.3 Функція втрат та оптимізація,3,[FILL],[FILL],test,manual
+DL033,Що таке нейрон і як він обробляє інформацію?,definitional,deep_learning,1.4 Введення в нейронні мережі. Backpropagation,4,[FILL],[FILL],test,manual
+DL034,Як побудувати першу нейромережу на Python?,procedural,deep_learning,'Hello World' of neural networks,23,[FILL],[FILL],test,manual
+DL035,Як візуалізувати роботу згорткової мережі?,procedural,deep_learning,3.4. Візуалізація згорткової нейромережі покращення точності розпізнавання зображень (Python) (Нейромережі для комп зору),14,[FILL],[FILL],test,manual
+DL036,Що таке feature map у CNN?,definitional,deep_learning,3.2. Згорткові нейроні мережі. Детальний огляд архітектури (Нейромережі для комп зору),12,[FILL],[FILL],test,manual
+DL037,Яка роль функції активації в нейромережі?,definitional,deep_learning,1.4 Введення в нейронні мережі. Backpropagation,4,[FILL],[FILL],test,manual
+DL038,Що таке dropout і навіщо він потрібен?,definitional,deep_learning,2.1. Основи навчання глибоких нейроних мереж,5,[FILL],[FILL],test,manual
+DL039,Як розпізнати об'єкт на зображенні за допомогою Python?,procedural,deep_learning,3.3. Розпізнавання об`єктів на зображеннях (Python) (Нейромережі для комп зору),13,[FILL],[FILL],test,manual
+DL040,Що таке batch size і як він впливає на навчання?,definitional,deep_learning,2.1. Основи навчання глибоких нейроних мереж,5,[FILL],[FILL],test,manual
+DL_NA001,Як підключити нейромережу до бази даних PostgreSQL?,no_answer,deep_learning,,,,,test,manual
+DL_NA002,Скільки параметрів має модель GPT-4?,no_answer,deep_learning,,,,,test,manual
+DL_NA003,Як розгорнути нейромережу в Docker контейнері?,no_answer,deep_learning,,,,,dev,manual
+DL_NA004,Що таке reinforcement learning з людським зворотним зв'язком?,no_answer,deep_learning,,,,,test,manual
+AML001,Що таке активне навчання (active learning)?,definitional,active_ml,АМН_1 (25)_Огляд роботи з частковопромаркованими даними,1,[FILL],[FILL],dev,manual
+AML002,Навіщо позначати лише частину даних у машинному навчанні?,paraphrase,active_ml,АМН_1 (25)_Огляд роботи з частковопромаркованими даними,1,[FILL],[FILL],dev,manual
+AML003,Що таке semi-supervised learning?,definitional,active_ml,АМН_1 (25)_Огляд роботи з частковопромаркованими даними,1,[FILL],[FILL],dev,manual
+AML004,Як оцінити якість моделі класифікації?,definitional,active_ml,Тема5-6_Частина1_Метрики,7,[FILL],[FILL],dev,manual
+AML005,Що таке precision і recall?,definitional,active_ml,Тема5-6_Частина1_Метрики,7,[FILL],[FILL],dev,manual
+AML006,Яка різниця між точністю та повнотою моделі?,paraphrase,active_ml,Тема5-6_Частина1_Метрики,7,[FILL],[FILL],dev,manual
+AML007,Що таке F1-score і коли його використовують?,definitional,active_ml,Тема5-6_Частина1_Метрики,7,[FILL],[FILL],test,manual
+AML008,Що таке регресія у контексті активного навчання?,term_gap,active_ml,АМН_2 (актМН) -25,2,[FILL],[FILL],test,manual
+AML009,Як вибрати наступний приклад для розмітки?,procedural,active_ml,АМН_2 (актМН) -25,2,[FILL],[FILL],test,manual
+AML010,Що таке query strategy?,definitional,active_ml,АМН_2 (актМН) -25,2,[FILL],[FILL],test,manual
+AML011,Як зменшити кількість розмічених даних і зберегти якість моделі?,paraphrase,active_ml,АМН_3,3,[FILL],[FILL],test,manual
+AML012,Що таке uncertainty sampling?,definitional,active_ml,АМН_3,3,[FILL],[FILL],test,manual
+AML013,Як інтерфейс розмітника впливає на якість датасету?,procedural,active_ml,АМН_4 (інтерф)_25,4,[FILL],[FILL],test,manual
+AML014,Що таке performance-based методи в активному навчанні?,definitional,active_ml,Performance-based Methods_Final,5,[FILL],[FILL],test,manual
+AML015,Як виміряти ефективність стратегії активного навчання?,paraphrase,active_ml,Тема5-6_Частина1_Метрики,7,[FILL],[FILL],test,manual
+AML_NA001,Як інтегрувати активне навчання з хмарним сховищем AWS?,no_answer,active_ml,,,,,test,manual
+AML_NA002,Скільки коштує розмітка через Amazon Mechanical Turk?,no_answer,active_ml,,,,,dev,manual

@@ -1,0 +1,31 @@
+lecture_index,lecture_id,course,slide_count
+1,1.1. Введення в глибинне навчання (частина 1-2),deep_learning,32
+2,1.2 Класифікація зображень,deep_learning,57
+3,1.3 Функція втрат та оптимізація,deep_learning,48
+4,1.4 Введення в нейронні мережі. Backpropagation,deep_learning,50
+5,2.1. Основи навчання глибоких нейроних мереж,deep_learning,53
+6,2.2.Розпізнавання предметів (нейромережі на Python),deep_learning,69
+7,2.3_Збереження нейронної мережі та іі використання  (Python),deep_learning,43
+8,2.4 Keras Tuner - автоматична оптимізація гіперпараметрів нейромережі,deep_learning,44
+9,3.1 Згорткові нейроні мережі (Python) (Нейромережі для комп зору),deep_learning,29
+10,3.10. Доповнення даних (data augmentation)(Python) (Нейромережі для комп зору),deep_learning,54
+11,3.11. Мультикласова класифікація з доповнення даних (data augmentation)(Python) (Нейромережі для комп зору),deep_learning,18
+12,3.2. Згорткові нейроні мережі. Детальний огляд архітектури (Нейромережі для комп зору),deep_learning,75
+13,3.3. Розпізнавання об`єктів на зображеннях (Python) (Нейромережі для комп зору),deep_learning,45
+14,3.4. Візуалізація згорткової нейромережі покращення точності розпізнавання зображень (Python) (Нейромережі для комп зору),deep_learning,79
+15,3.5. Попередньо навчені нейромережі (Python) (Нейромережі для комп зору),deep_learning,34
+16,3.7. Підготовка власного набору зображень в Keras (Python) (Нейромережі для комп зору),deep_learning,48
+17,3.8. Перенесення навчання (Transfer Learning)(Python) (Нейромережі для комп зору),deep_learning,27
+18,3.9. Тонке налаштування нейронної мережі (fine tining)(Python) (Нейромережі для комп зору),deep_learning,28
+19,4.1. Text Tokenization and Converting Sentences to Sequences,deep_learning,91
+20,4.3. Word Embeddings – щільні векторні представлення слів,deep_learning,48
+21,Introduction to training neural networks. Review,deep_learning,15
+22,Лекція 4.5. Одновимірні згорткові мережі. Класифікація текстів,deep_learning,29
+23,'Hello World' of neural networks,deep_learning,19
+1,АМН_1 (25)_Огляд роботи з частковопромаркованими даними,active_ml,27
+2,АМН_2 (актМН) -25,active_ml,47
+3,АМН_3,active_ml,79
+4,АМН_4 (інтерф)_25,active_ml,85
+5,Performance-based Methods_Final,active_ml,58
+6,Tema7_AML_z_novymy_slaidamy2,active_ml,67
+7,Тема5-6_Частина1_Метрики,active_ml,119
